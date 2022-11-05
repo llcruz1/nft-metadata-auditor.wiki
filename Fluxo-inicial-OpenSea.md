@@ -1,4 +1,4 @@
-[Update] Este fluxo foi removido da aplicação para consultar diretamente na blockchain.
+##  [Update] Este fluxo foi removido da aplicação para consultar diretamente na blockchain.
 
 1. Abrir página de um NFT no OpenSea.
 >  https://opensea.io/assets/ethereum/0x394e3d3044fc89fcdd966d3cb35ac0b32b0cda91/9626
